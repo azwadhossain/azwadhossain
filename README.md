@@ -1,16 +1,14 @@
-## Hi there 👋
-
-<!--
-**azwadhossain/azwadhossain** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Hi, I'm Azwad Hossain 👋
+Mechanical Engineering student (Class of Dec 2027) focused on mechanical design and analysis.
+I design parts that can actually be manufactured, prove them with simulation and calculations, and document the whole process.
+🔧 Skills
+CAD & Drawings: SolidWorks, Fusion 360, GD&T, engineering drawings, tolerance analysis
+Analysis: ANSYS (FEA), hand calculations, mechanics of materials, thermodynamics
+Programming & Data: Python, MATLAB
+🚀 Featured Projects
+Portfolio projects coming soon — currently building documented design and analysis projects.
+🎓 Education
+B.S. Mechanical Engineering — expected Dec 2027
+📫 Contact
+GitHub: @azwadhossain
+Portfolio: <!-- azwadhossain.github.io coming soon -->
